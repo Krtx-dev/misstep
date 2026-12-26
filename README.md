@@ -2,7 +2,7 @@
 
 **Find the rule behind the wrong answer.** Photograph a maths worksheet and Misstep works out which misconception produced a child's mistakes, replays their thinking step by step, and gives the teacher a way to fix it.
 
-**[Try it in your browser](https://krtx-dev.github.io/misstep/)**. No login, no API key, no upload.
+**[Try it in your browser](https://krtx-dev.github.io/misstep/)**. No login, no API key, no upload. **[Watch the 2-minute demo](https://youtu.be/DMNvhdz9z94)**.
 
 Built for ForgeHacks December 2026, AI + Education track.
 
