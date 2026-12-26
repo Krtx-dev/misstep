@@ -24,6 +24,8 @@ You can also print a sheet from the Scan page, fill it in by hand and photograph
 
 ## How it works
 
+![Rules predict answers, the CNN reads digits, and the page decides](docs/how-it-works.jpg)
+
 ```mermaid
 flowchart LR
   P[Photo] --> G[Find page<br/>4 squares, homography,<br/>checksummed code]
